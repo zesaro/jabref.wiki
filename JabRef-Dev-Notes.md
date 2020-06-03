@@ -11,3 +11,13 @@ Current state
 - [Comments on Mockup](https://github.com/JabRef/jabref/issues/5888#issuecomment-591793881)
 
 ## Analysis
+
+### Action
+
+### GUI
+
+### Listener
+
+### Util
+
+### Worker
